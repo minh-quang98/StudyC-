@@ -1,0 +1,8 @@
+D:\Code\studyC#\BaiMang2Chieu\bin\Debug\BaiMang2Chieu.exe.config
+D:\Code\studyC#\BaiMang2Chieu\bin\Debug\BaiMang2Chieu.exe
+D:\Code\studyC#\BaiMang2Chieu\bin\Debug\BaiMang2Chieu.pdb
+D:\Code\studyC#\BaiMang2Chieu\obj\Debug\BaiMang2Chieu.csproj.AssemblyReference.cache
+D:\Code\studyC#\BaiMang2Chieu\obj\Debug\BaiMang2Chieu.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BaiMang2Chieu\obj\Debug\BaiMang2Chieu.exe
+D:\Code\studyC#\BaiMang2Chieu\obj\Debug\BaiMang2Chieu.pdb
+D:\Code\studyC#\BaiMang2Chieu\obj\Debug\BaiMang2Chieu.exe.config

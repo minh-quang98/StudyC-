@@ -1,0 +1,7 @@
+D:\Code\studyC#\Bai7.2\bin\Debug\Bai7.2.exe.config
+D:\Code\studyC#\Bai7.2\bin\Debug\Bai7.2.exe
+D:\Code\studyC#\Bai7.2\bin\Debug\Bai7.2.pdb
+D:\Code\studyC#\Bai7.2\obj\Debug\Bai7.2.csproj.AssemblyReference.cache
+D:\Code\studyC#\Bai7.2\obj\Debug\Bai7.2.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\Bai7.2\obj\Debug\Bai7.2.exe
+D:\Code\studyC#\Bai7.2\obj\Debug\Bai7.2.pdb

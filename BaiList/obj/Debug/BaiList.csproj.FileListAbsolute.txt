@@ -1,0 +1,8 @@
+D:\Code\studyC#\BaiList\bin\Debug\BaiList.exe.config
+D:\Code\studyC#\BaiList\bin\Debug\BaiList.exe
+D:\Code\studyC#\BaiList\bin\Debug\BaiList.pdb
+D:\Code\studyC#\BaiList\obj\Debug\BaiList.csproj.AssemblyReference.cache
+D:\Code\studyC#\BaiList\obj\Debug\BaiList.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BaiList\obj\Debug\BaiList.exe
+D:\Code\studyC#\BaiList\obj\Debug\BaiList.pdb
+D:\Code\studyC#\BaiList\obj\Debug\BaiList.exe.config

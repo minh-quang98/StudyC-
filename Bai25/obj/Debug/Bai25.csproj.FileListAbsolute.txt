@@ -1,0 +1,7 @@
+D:\Code\studyC#\Bai25\bin\Debug\Bai25.exe.config
+D:\Code\studyC#\Bai25\bin\Debug\Bai25.exe
+D:\Code\studyC#\Bai25\bin\Debug\Bai25.pdb
+D:\Code\studyC#\Bai25\obj\Debug\Bai25.csproj.AssemblyReference.cache
+D:\Code\studyC#\Bai25\obj\Debug\Bai25.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\Bai25\obj\Debug\Bai25.exe
+D:\Code\studyC#\Bai25\obj\Debug\Bai25.pdb

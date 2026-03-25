@@ -1,0 +1,8 @@
+D:\Code\studyC#\BtRandom\bin\Debug\BtRandom.exe.config
+D:\Code\studyC#\BtRandom\bin\Debug\BtRandom.exe
+D:\Code\studyC#\BtRandom\bin\Debug\BtRandom.pdb
+D:\Code\studyC#\BtRandom\obj\Debug\BtRandom.csproj.AssemblyReference.cache
+D:\Code\studyC#\BtRandom\obj\Debug\BtRandom.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BtRandom\obj\Debug\BtRandom.exe
+D:\Code\studyC#\BtRandom\obj\Debug\BtRandom.pdb
+D:\Code\studyC#\BtRandom\obj\Debug\BtRandom.exe.config

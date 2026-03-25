@@ -1,0 +1,8 @@
+D:\Code\studyC#\BaiKieuChar\bin\Debug\BaiKieuChar.exe.config
+D:\Code\studyC#\BaiKieuChar\bin\Debug\BaiKieuChar.exe
+D:\Code\studyC#\BaiKieuChar\bin\Debug\BaiKieuChar.pdb
+D:\Code\studyC#\BaiKieuChar\obj\Debug\BaiKieuChar.csproj.AssemblyReference.cache
+D:\Code\studyC#\BaiKieuChar\obj\Debug\BaiKieuChar.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BaiKieuChar\obj\Debug\BaiKieuChar.exe
+D:\Code\studyC#\BaiKieuChar\obj\Debug\BaiKieuChar.pdb
+D:\Code\studyC#\BaiKieuChar\obj\Debug\BaiKieuChar.exe.config

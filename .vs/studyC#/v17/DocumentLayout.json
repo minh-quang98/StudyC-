@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\studyC#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5946FCE7-B957-4FA2-B4AF-1944745CF0C3}|Bai28\\Bai28.csproj|d:\\code\\studyc#\\bai28\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5946FCE7-B957-4FA2-B4AF-1944745CF0C3}|Bai28\\Bai28.csproj|solutionrelative:bai28\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF25B6D-479D-4C59-8A98-63EED203DDCE}|BaiList\\BaiList.csproj|d:\\code\\studyc#\\bailist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF25B6D-479D-4C59-8A98-63EED203DDCE}|BaiList\\BaiList.csproj|solutionrelative:bailist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\studyC#\\BaiList\\Program.cs",
+              "RelativeDocumentMoniker": "BaiList\\Program.cs",
+              "ToolTip": "D:\\Code\\studyC#\\BaiList\\Program.cs",
+              "RelativeToolTip": "BaiList\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:10:49.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\studyC#\\Bai28\\Program.cs",
+              "RelativeDocumentMoniker": "Bai28\\Program.cs",
+              "ToolTip": "D:\\Code\\studyC#\\Bai28\\Program.cs",
+              "RelativeToolTip": "Bai28\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:00:06.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

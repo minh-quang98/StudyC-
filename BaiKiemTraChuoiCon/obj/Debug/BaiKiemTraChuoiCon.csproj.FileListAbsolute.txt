@@ -1,0 +1,7 @@
+D:\Code\studyC#\BaiKiemTraChuoiCon\bin\Debug\BaiKiemTraChuoiCon.exe.config
+D:\Code\studyC#\BaiKiemTraChuoiCon\bin\Debug\BaiKiemTraChuoiCon.exe
+D:\Code\studyC#\BaiKiemTraChuoiCon\bin\Debug\BaiKiemTraChuoiCon.pdb
+D:\Code\studyC#\BaiKiemTraChuoiCon\obj\Debug\BaiKiemTraChuoiCon.csproj.AssemblyReference.cache
+D:\Code\studyC#\BaiKiemTraChuoiCon\obj\Debug\BaiKiemTraChuoiCon.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BaiKiemTraChuoiCon\obj\Debug\BaiKiemTraChuoiCon.exe
+D:\Code\studyC#\BaiKiemTraChuoiCon\obj\Debug\BaiKiemTraChuoiCon.pdb

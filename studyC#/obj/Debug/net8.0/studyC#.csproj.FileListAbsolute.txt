@@ -1,0 +1,14 @@
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.AssemblyInfoInputs.cache
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.AssemblyInfo.cs
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\studyC#\bin\Debug\net8.0\studyC#.exe
+D:\Code\studyC#\studyC#\bin\Debug\net8.0\studyC#.deps.json
+D:\Code\studyC#\studyC#\bin\Debug\net8.0\studyC#.runtimeconfig.json
+D:\Code\studyC#\studyC#\bin\Debug\net8.0\studyC#.dll
+D:\Code\studyC#\studyC#\bin\Debug\net8.0\studyC#.pdb
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.dll
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\refint\studyC#.dll
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.pdb
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\studyC#.genruntimeconfig.cache
+D:\Code\studyC#\studyC#\obj\Debug\net8.0\ref\studyC#.dll

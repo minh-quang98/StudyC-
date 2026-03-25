@@ -1,0 +1,8 @@
+D:\Code\studyC#\BaiDateTime\bin\Debug\BaiDateTime.exe.config
+D:\Code\studyC#\BaiDateTime\bin\Debug\BaiDateTime.exe
+D:\Code\studyC#\BaiDateTime\bin\Debug\BaiDateTime.pdb
+D:\Code\studyC#\BaiDateTime\obj\Debug\BaiDateTime.csproj.AssemblyReference.cache
+D:\Code\studyC#\BaiDateTime\obj\Debug\BaiDateTime.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BaiDateTime\obj\Debug\BaiDateTime.exe
+D:\Code\studyC#\BaiDateTime\obj\Debug\BaiDateTime.pdb
+D:\Code\studyC#\BaiDateTime\obj\Debug\BaiDateTime.exe.config

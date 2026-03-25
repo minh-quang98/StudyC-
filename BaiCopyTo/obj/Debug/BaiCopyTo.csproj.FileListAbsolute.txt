@@ -1,0 +1,8 @@
+D:\Code\studyC#\BaiCopyTo\bin\Debug\BaiCopyTo.exe.config
+D:\Code\studyC#\BaiCopyTo\bin\Debug\BaiCopyTo.exe
+D:\Code\studyC#\BaiCopyTo\bin\Debug\BaiCopyTo.pdb
+D:\Code\studyC#\BaiCopyTo\obj\Debug\BaiCopyTo.csproj.AssemblyReference.cache
+D:\Code\studyC#\BaiCopyTo\obj\Debug\BaiCopyTo.csproj.CoreCompileInputs.cache
+D:\Code\studyC#\BaiCopyTo\obj\Debug\BaiCopyTo.exe
+D:\Code\studyC#\BaiCopyTo\obj\Debug\BaiCopyTo.pdb
+D:\Code\studyC#\BaiCopyTo\obj\Debug\BaiCopyTo.exe.config
