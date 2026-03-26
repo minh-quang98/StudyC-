@@ -1,0 +1,8 @@
+E:\quangnm\C#\StudyC-\BaiDictionary\bin\Debug\BaiDictionary.exe.config
+E:\quangnm\C#\StudyC-\BaiDictionary\bin\Debug\BaiDictionary.exe
+E:\quangnm\C#\StudyC-\BaiDictionary\bin\Debug\BaiDictionary.pdb
+E:\quangnm\C#\StudyC-\BaiDictionary\obj\Debug\BaiDictionary.csproj.AssemblyReference.cache
+E:\quangnm\C#\StudyC-\BaiDictionary\obj\Debug\BaiDictionary.csproj.CoreCompileInputs.cache
+E:\quangnm\C#\StudyC-\BaiDictionary\obj\Debug\BaiDictionary.exe
+E:\quangnm\C#\StudyC-\BaiDictionary\obj\Debug\BaiDictionary.pdb
+E:\quangnm\C#\StudyC-\BaiDictionary\obj\Debug\BaiDictionary.exe.config

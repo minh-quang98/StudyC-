@@ -1,0 +1,8 @@
+E:\quangnm\C#\StudyC-\BaiHam\bin\Debug\BaiHam.exe.config
+E:\quangnm\C#\StudyC-\BaiHam\bin\Debug\BaiHam.exe
+E:\quangnm\C#\StudyC-\BaiHam\bin\Debug\BaiHam.pdb
+E:\quangnm\C#\StudyC-\BaiHam\obj\Debug\BaiHam.csproj.AssemblyReference.cache
+E:\quangnm\C#\StudyC-\BaiHam\obj\Debug\BaiHam.csproj.CoreCompileInputs.cache
+E:\quangnm\C#\StudyC-\BaiHam\obj\Debug\BaiHam.exe
+E:\quangnm\C#\StudyC-\BaiHam\obj\Debug\BaiHam.pdb
+E:\quangnm\C#\StudyC-\BaiHam\obj\Debug\BaiHam.exe.config

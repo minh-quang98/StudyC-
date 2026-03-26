@@ -1,0 +1,8 @@
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\bin\Debug\BaiXulyngoaile.exe.config
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\bin\Debug\BaiXulyngoaile.exe
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\bin\Debug\BaiXulyngoaile.pdb
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\obj\Debug\BaiXulyngoaile.csproj.AssemblyReference.cache
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\obj\Debug\BaiXulyngoaile.csproj.CoreCompileInputs.cache
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\obj\Debug\BaiXulyngoaile.exe
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\obj\Debug\BaiXulyngoaile.pdb
+E:\quangnm\C#\StudyC-\BaiXulyngoaile\obj\Debug\BaiXulyngoaile.exe.config
