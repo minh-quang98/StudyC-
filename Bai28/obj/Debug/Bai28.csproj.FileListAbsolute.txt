@@ -6,3 +6,11 @@ D:\Code\studyC#\Bai28\obj\Debug\Bai28.csproj.CoreCompileInputs.cache
 D:\Code\studyC#\Bai28\obj\Debug\Bai28.exe
 D:\Code\studyC#\Bai28\obj\Debug\Bai28.pdb
 D:\Code\studyC#\Bai28\obj\Debug\Bai28.exe.config
+E:\quangnm\C#\StudyC-\Bai28\bin\Debug\Bai28.exe.config
+E:\quangnm\C#\StudyC-\Bai28\bin\Debug\Bai28.exe
+E:\quangnm\C#\StudyC-\Bai28\bin\Debug\Bai28.pdb
+E:\quangnm\C#\StudyC-\Bai28\obj\Debug\Bai28.csproj.AssemblyReference.cache
+E:\quangnm\C#\StudyC-\Bai28\obj\Debug\Bai28.exe.config
+E:\quangnm\C#\StudyC-\Bai28\obj\Debug\Bai28.csproj.CoreCompileInputs.cache
+E:\quangnm\C#\StudyC-\Bai28\obj\Debug\Bai28.exe
+E:\quangnm\C#\StudyC-\Bai28\obj\Debug\Bai28.pdb

@@ -1,0 +1,8 @@
+E:\quangnm\C#\StudyC-\Bai30\bin\Debug\Bai30.exe.config
+E:\quangnm\C#\StudyC-\Bai30\bin\Debug\Bai30.exe
+E:\quangnm\C#\StudyC-\Bai30\bin\Debug\Bai30.pdb
+E:\quangnm\C#\StudyC-\Bai30\obj\Debug\Bai30.csproj.AssemblyReference.cache
+E:\quangnm\C#\StudyC-\Bai30\obj\Debug\Bai30.csproj.CoreCompileInputs.cache
+E:\quangnm\C#\StudyC-\Bai30\obj\Debug\Bai30.exe
+E:\quangnm\C#\StudyC-\Bai30\obj\Debug\Bai30.pdb
+E:\quangnm\C#\StudyC-\Bai30\obj\Debug\Bai30.exe.config

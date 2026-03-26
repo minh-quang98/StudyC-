@@ -31,42 +31,57 @@ namespace Bai28
                 list.Add(x);
             }
 
+            // Thêm bước loại bỏ các trường duplicate và check xem mảng có bao nhiêu phần tử
+            // nếu có 1 phần tử báo lỗi là số phần tử khác nhau trong mảng phải lớn hơn hoặc bằng 2
+            // nếu > 1 cho chạy tiếp
+
             int SoNhoNhat = list[0];
             int SoNhoThuHai = list[0];
             int SoLonNhat = list[0];
             int SoLonThuHai = list[0];
+            int IndexSoNhoNhat = 0;
+            int IndexSoNhoThuHai = 0;
+            int IndexSoLonNhat = 0;
+            int IndexSoLonThuHai = 0;
             Console.WriteLine("List vừa nhập là: ");
             for (int i = 0; i < list.Count; i++)
             {
                 Console.Write(list[i] + " ");
-                if (i == 0)
-                {
-                    continue;
-                }
+                //Không cần thiết
+                //if (i == 0)
+                //{
+                //    continue;
+                //}
                 if (list[i] < SoNhoNhat)
                 {
                     SoNhoThuHai = SoNhoNhat;
+                    IndexSoNhoThuHai = IndexSoNhoNhat;
                     SoNhoNhat = list[i];
+                    IndexSoNhoNhat = i;
                 }
                 else if (list[i] < SoNhoThuHai && list[i] != SoNhoNhat)
                 {
                     SoNhoThuHai = list[i];
+                    IndexSoNhoThuHai = i;
                 }
                 if (list[i] > SoLonNhat)
                 {
                     SoLonThuHai = SoLonNhat;
+                    IndexSoLonThuHai = IndexSoLonNhat;
                     SoLonNhat = list[i];
+                    IndexSoLonNhat = i;
                 }
                 else if (list[i] > SoLonThuHai && list[i] != SoLonNhat)
                 {
                     SoLonThuHai = list[i];
+                    IndexSoLonThuHai = i;
                 }
             }
             Console.WriteLine();
             Console.WriteLine("Số nhỏ thứ 2 trong list là: " + SoNhoThuHai);
-            Console.WriteLine("Index của số nhỏ thứ 2 là: " + list.IndexOf(SoNhoThuHai));
+            Console.WriteLine("Index của số nhỏ thứ 2 là: " + IndexSoNhoThuHai);
             Console.WriteLine("Số lớn thứ 2 trong list là: " + SoLonThuHai);
-            Console.WriteLine("Index của số lớn thứ 2 là: " + list.IndexOf(SoLonThuHai));
+            Console.WriteLine("Index của số lớn thứ 2 là: " + IndexSoLonThuHai);
             Console.ReadLine();
         }
     }
